@@ -1,0 +1,94 @@
+body{
+    background-color: rgb(205, 205, 205);
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+header{
+    background-color: black;
+    width: 100%;
+    height: 40px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.main{
+    margin: 10px;
+    width: 95%;
+    display: flex;
+    flex-direction: column;
+    justify-content: left;
+    align-items: center;
+    gap: 10px;
+    background-color:rgb(204, 204, 204) ;
+}
+
+.search-bar{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+.search-bar input{
+    width: 82%;
+    background-color: rgb(217, 217, 217);
+    border: 1px solid black;
+    color: black;
+}
+
+.search-button{
+    width: 15%;
+    height: 40px;
+    background-color: black;
+    color: white;
+    border:none;
+}
+
+.filters{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.filters button{
+    width: 15%;
+    height: 40px;
+    background-color: black;
+    color: white;
+    border:none;
+    text-align: center;
+}
+
+.table{
+    width: 100%;
+}
+.table table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #d9d9d9;
+}
+
+.table th,
+.table td {
+    border: 1px solid #333;
+    padding: 12px;
+    text-align: left;
+}
+
+.student-avatar {
+    width: 30px;
+    height: 30px;
+    border: 1px solid #333;
+    border-radius: 50%;
+    vertical-align: middle;
+    margin-right: 10px;
+}

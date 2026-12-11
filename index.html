@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>Student Portel</header>
+    <main class="main">
+        <div class="search-bar">
+            <input type="text" name="search" placeholder="Search">
+            <button class="search-button" type="button" placeholder="search">Search</button>
+        </div>
+        <div class="filters">
+            <button type="button" class="sortatoz">Sort A-Z</button>
+            <button type="button" class="sortztoa">Sort Z-A</button>
+            <button type="button" class="sortbymarks">Sort by Marks</button>
+            <button type="button" class="sortbypssing">Sort by Passing</button>
+            <button type="button" class="sortbyclass">Sort by Class</button>
+            <button type="button" class="sortbygender">Sort by Gender</button>
+        </div>
+        <div class="table">
+            <table border>
+                <caption class="male-caption" style="font-weight: bold;font-size: 25px;">Male Students</caption>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Class</th>
+                        <th>Marks</th>
+                        <th>Passing</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody class="table-body"></tbody>
+            </table>
+            <table id="female-table" border hidden>
+                <caption style="font-weight: bold;font-size: 25px;">Female Students</caption>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Gender</th>
+                        <th>Class</th>
+                        <th>Marks</th>
+                        <th>Passing</th>
+                        <th>Email</th>
+                    </tr>
+                </thead>
+                <tbody id="female-table-body"></tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+
+</html>
